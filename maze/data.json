@@ -2,5 +2,7 @@
   "code": "tds-fb15267e06",
   "orders": 14,
   "revenue": 3860,
-  "top_item": "samosa"
+  "top_item": "samosa",
+  "version": 2,
+  "currency": "INR"
 }
